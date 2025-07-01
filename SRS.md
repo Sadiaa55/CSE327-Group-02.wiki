@@ -1,7 +1,7 @@
 # Software Requirements Specification
 for
 
-## CineTicket Mobile Application
+## Chayachobi Mobile Application
 Prepared by
 .....................................................
 
@@ -24,7 +24,7 @@ Software Engineering (CSE - 327)
 
 # Chapter 1
 ## Introduction:
-In today's fast-paced entertainment world, the call for hassle-free ticketing options is louder than ever. With cinemas offering more immersive experiences, the importance of smooth ticket management systems cannot be overstated. That is where CineTicket steps in – a mobile app designed to transform how movie lovers handle their tickets online.
+In today's fast-paced entertainment world, the call for hassle-free ticketing options is louder than ever. With cinemas offering more immersive experiences, the importance of smooth ticket management systems cannot be overstated. That is where Chayachobi steps in – a mobile app designed to transform how movie lovers handle their tickets online.
 
 ## 1.1 Purpose:
 
@@ -41,7 +41,7 @@ In today's fast-paced entertainment world, the call for hassle-free ticketing op
 
 
 ## 1.4 Product Scope:
-CineTicket represents a groundbreaking mobile app that seeks to revolutionize how users engage with movie ticketing. With a focus on delivering a smooth and convenient platform, it enables movie enthusiasts to effortlessly handle their ticketing requirements using their smartphones. Here's what CineTicket has in store for you:
+Chayachobi represents a groundbreaking mobile app that seeks to revolutionize how users engage with movie ticketing. With a focus on delivering a smooth and convenient platform, it enables movie enthusiasts to effortlessly handle their ticketing requirements using their smartphones. Here's what Chayachobi has in store for you:
 
 Users can buy tickets from our mobile application.
 Users can pre-book upcoming movie tickets from our mobile application.
@@ -64,14 +64,14 @@ Movie lovers can watch their demanding movies on the big screen.
 
 # Chapter 2
 ## Overall Description
-We are developing a mobile-based application, “CineTicket” to help moviegoers to access their movie tickets digitally. our goal is to make buying movie tickets a breeze. We want to connect movie lovers with ticket sellers, giving them plenty of choices for buying, swapping, and organizing tickets. Our app will have a user-friendly design, making it easy for users to browse different movie genres, pick their seats, and securely pay for their tickets.
+We are developing a mobile-based application, “Chayachobi” to help moviegoers to access their movie tickets digitally. our goal is to make buying movie tickets a breeze. We want to connect movie lovers with ticket sellers, giving them plenty of choices for buying, swapping, and organizing tickets. Our app will have a user-friendly design, making it easy for users to browse different movie genres, pick their seats, and securely pay for their tickets.
 
 ## 2.1 User Classes and Characteristics
 
 ## 2.2 User Needs
 
 ## 2.3 Operating Environment
-CineTicket will be a mobile-based application accessible through a standard on any device with an internet connection. It should be compatible with mobile device platforms (Android, iOS).
+Chayachobi will be a mobile-based application accessible through a standard on any device with an internet connection. It should be compatible with mobile device platforms (Android, iOS).
 
 Platform: Android, iOS
 Programming Language: Dart
@@ -95,14 +95,14 @@ Database: Firebase
 
 **2. Use Case: Refunding Tickets**
 
-**User Story: As a user of CineTicket, I want the option to refund my tickets under certain conditions, providing flexibility in case my plans change.**
+**User Story: As a user of Chayachobi, I want the option to refund my tickets under certain conditions, providing flexibility in case my plans change.**
 
 **Confirmation:**
 1. When initiating a ticket refund, the user needs to request the refund at least 12 hours before the movie starts.
 2. Upon successful completion of the refund process, the user receives a notification confirming the cancellation of their ticket and the issuance of a refund, if applicable.
 
 **3. Use Case: Seat Selection**
-**User Story: As a moviegoer, I want the ability to select my preferred seats within the cinema auditorium when purchasing tickets through the CineTicket app.**
+**User Story: As a moviegoer, I want the ability to select my preferred seats within the cinema auditorium when purchasing tickets through the Chayachobi app.**
 
 **Confirmation:**
 1. The app displays an interactive seating map for the chosen movie screening, allowing users to select seats based on availability.
@@ -110,7 +110,7 @@ Database: Firebase
 
 **4. Use Case: Pre-booking Upcoming Movie Tickets**
 
-**User Story: As a regular moviegoer, I want to pre-book tickets for future screenings through the CineTicket app to ensure I don't miss out on anticipated movies.**
+**User Story: As a regular moviegoer, I want to pre-book tickets for future screenings through the Chayachobi app to ensure I don't miss out on anticipated movies.**
 
 **Confirmation:**
 1. The app allows me to view a calendar of upcoming movie releases and their respective showtimes.
@@ -118,7 +118,7 @@ Database: Firebase
 
 **5. Use Case: Digital Ticket Access**
 
-**User Story: As a user of CineTicket, I expect to receive digital tickets for my purchased movie tickets for easy access on my smartphone.**
+**User Story: As a user of Chayachobi, I expect to receive digital tickets for my purchased movie tickets for easy access on my smartphone.**
 
 **Confirmation:**
 1. Upon completing a ticket purchase or pre-booking, the app provides a digital ticket within the user's account.
@@ -126,7 +126,7 @@ Database: Firebase
 
 **6. Use Case: ​​Notification for Upcoming Movies**
 
-**User Story: As a movie enthusiast, I want to receive notifications from the CineTicket app about upcoming movie releases, special screenings, and promotions.**
+**User Story: As a movie enthusiast, I want to receive notifications from the Chayachobi app about upcoming movie releases, special screenings, and promotions.**
 
 **Confirmation:**
 1. The app sends notifications to user's devices regarding upcoming movies based on their preferences and interests.
@@ -134,7 +134,7 @@ Database: Firebase
 
 **7. Use Case: Genre Preferences**
 
-**User Story: As a user, I want to be able to indicate my interest in specific genres of movies within the CineTicket app, so I can receive personalized recommendations for films that align with my preferences.**
+**User Story: As a user, I want to be able to indicate my interest in specific genres of movies within the Chayachobi app, so I can receive personalized recommendations for films that align with my preferences.**
 
 **Confirmation:**
 1. After selecting their preferred genres from a list provided by the app, the user receives a confirmation message acknowledging their genre preferences.
@@ -142,7 +142,7 @@ Database: Firebase
 
 **8. Use Case: Customer Support**
 
-**User Story: As a user of CineTicket, I expect to have access to 24/7 customer support through the app in case I encounter any issues or have inquiries.**
+**User Story: As a user of Chayachobi, I expect to have access to 24/7 customer support through the app in case I encounter any issues or have inquiries.**
 
 **Confirmation:**
 1. The user navigates to the app's customer support section and sees clear information about how to reach customer support representatives, including options for live chat, email, or phone support.
@@ -150,7 +150,7 @@ Database: Firebase
 
 **9.User Case: User Ratings and Reviews**
 
-**User Story: As a registered user of CineTicket, I want to be able to rate and review movies I have watched so that I can share my opinions with others and make informed decisions about future movie selections.**
+**User Story: As a registered user of Chayachobi, I want to be able to rate and review movies I have watched so that I can share my opinions with others and make informed decisions about future movie selections.**
 
 **Confirmation:**
 1. Users can rate movies on a scale of 1 to 5 stars based on their viewing experience.
@@ -159,7 +159,7 @@ Database: Firebase
 
 **10.User Case: Wishlist**
 
-**User Story: As a registered user of CineTicket, I want to create and manage a wishlist of upcoming or desired movies so that I can keep track of them and receive notifications or updates when they become available for booking or screening.**
+**User Story: As a registered user of Chayachobi, I want to create and manage a wishlist of upcoming or desired movies so that I can keep track of them and receive notifications or updates when they become available for booking or screening.**
 
 **Confirmation:**
 1. Users can easily add movies to their wishlist from the movie details page or search results, using a simple and intuitive interface.
