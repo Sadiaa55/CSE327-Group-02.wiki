@@ -81,63 +81,90 @@ Database: Firebase
 
 ## 2.5 Assumptions
 
-### # Chapter 3
+# Chapter 3
 ## Requirements
 ## 3.1 Functional Requirements
 **1. Use Case: Purchasing Tickets**
-**User Story: As a movie enthusiast, I want to be able to buy tickets directly from the Cine Ticket mobile application, so I can easily secure my seats for the movie I want to watch.**
-**Confirmation:**
-Upon completing the ticket purchase, the user receives a confirmation email with details of their booking, including movie title, showtime, and seat selection.
 
-The user's digital ticket is displayed on the app's interface, confirming their successful purchase and providing them with easy access to their ticket when needed.
+**User Story: As a movie enthusiast, I want to be able to buy tickets directly from the Cine Ticket mobile application, so I can easily secure my seats for the movie I want to watch.**
+
+**Confirmation:**
+1. Upon completing the ticket purchase, the user receives a confirmation email with details of their booking, including movie title, showtime, and seat selection.
+
+2. The user's digital ticket is displayed on the app's interface, confirming their successful purchase and providing them with easy access to their ticket when needed.
 
 **2. Use Case: Refunding Tickets**
+
 **User Story: As a user of CineTicket, I want the option to refund my tickets under certain conditions, providing flexibility in case my plans change.**
+
 **Confirmation:**
-When initiating a ticket refund, the user needs to request the refund at least 12 hours before the movie starts.
-Upon successful completion of the refund process, the user receives a notification confirming the cancellation of their ticket and the issuance of a refund, if applicable.
+1. When initiating a ticket refund, the user needs to request the refund at least 12 hours before the movie starts.
+2. Upon successful completion of the refund process, the user receives a notification confirming the cancellation of their ticket and the issuance of a refund, if applicable.
+
 **3. Use Case: Seat Selection**
 **User Story: As a moviegoer, I want the ability to select my preferred seats within the cinema auditorium when purchasing tickets through the CineTicket app.**
+
 **Confirmation:**
-The app displays an interactive seating map for the chosen movie screening, allowing users to select seats based on availability.
-After selecting seats, the app will ask for confirmation of the chosen seats before moving on to the payment stage.
+1. The app displays an interactive seating map for the chosen movie screening, allowing users to select seats based on availability.
+2. After selecting seats, the app will ask for confirmation of the chosen seats before moving on to the payment stage.
+
 **4. Use Case: Pre-booking Upcoming Movie Tickets**
+
 **User Story: As a regular moviegoer, I want to pre-book tickets for future screenings through the CineTicket app to ensure I don't miss out on anticipated movies.**
+
 **Confirmation:**
-The app allows me to view a calendar of upcoming movie releases and their respective showtimes.
-After selecting a desired movie and showtime, I can proceed to pre-book tickets, with the option to choose specific seats if available.
+1. The app allows me to view a calendar of upcoming movie releases and their respective showtimes.
+2. After selecting a desired movie and showtime, I can proceed to pre-book tickets, with the option to choose specific seats if available.
+
 **5. Use Case: Digital Ticket Access**
+
 **User Story: As a user of CineTicket, I expect to receive digital tickets for my purchased movie tickets for easy access on my smartphone.**
+
 **Confirmation:**
-Upon completing a ticket purchase or pre-booking, the app provides a digital ticket within the user's account.
-The digital ticket includes essential details such as movie title, showtime, cinema location and seat numbers.
+1. Upon completing a ticket purchase or pre-booking, the app provides a digital ticket within the user's account.
+2. The digital ticket includes essential details such as movie title, showtime, cinema location and seat numbers.
+
 **6. Use Case: ​​Notification for Upcoming Movies**
+
 **User Story: As a movie enthusiast, I want to receive notifications from the CineTicket app about upcoming movie releases, special screenings, and promotions.**
+
 **Confirmation:**
-The app sends notifications to user's devices regarding upcoming movies based on their preferences and interests.
-Users have the option to enable or disable notifications for different types of movie-related updates within the app settings.
+1. The app sends notifications to user's devices regarding upcoming movies based on their preferences and interests.
+2. Users have the option to enable or disable notifications for different types of movie-related updates within the app settings.
+
 **7. Use Case: Genre Preferences**
+
 **User Story: As a user, I want to be able to indicate my interest in specific genres of movies within the CineTicket app, so I can receive personalized recommendations for films that align with my preferences.**
+
 **Confirmation:**
-After selecting their preferred genres from a list provided by the app, the user receives a confirmation message acknowledging their genre preferences.
-The user starts receiving notifications and movie recommendations aligned with their selected genres, indicating that the app has effectively saved and applied their preferences.
+1. After selecting their preferred genres from a list provided by the app, the user receives a confirmation message acknowledging their genre preferences.
+2. The user starts receiving notifications and movie recommendations aligned with their selected genres, indicating that the app has effectively saved and applied their preferences.
+
 **8. Use Case: Customer Support**
+
 **User Story: As a user of CineTicket, I expect to have access to 24/7 customer support through the app in case I encounter any issues or have inquiries.**
+
 **Confirmation:**
-The user navigates to the app's customer support section and sees clear information about how to reach customer support representatives, including options for live chat, email, or phone support.
-After reaching out to customer support through their preferred method, the user receives a timely response confirming receipt of their inquiry and providing assistance or resolution to their issue.
+1. The user navigates to the app's customer support section and sees clear information about how to reach customer support representatives, including options for live chat, email, or phone support.
+2. After reaching out to customer support through their preferred method, the user receives a timely response confirming receipt of their inquiry and providing assistance or resolution to their issue.
+
 **9.User Case: User Ratings and Reviews**
+
 **User Story: As a registered user of CineTicket, I want to be able to rate and review movies I have watched so that I can share my opinions with others and make informed decisions about future movie selections.**
+
 **Confirmation:**
-Users can rate movies on a scale of 1 to 5 stars based on their viewing experience.
-Users have the option to write detailed reviews sharing their thoughts and experiences about the movie.
-The app displays the average rating and total number of reviews for each movie prominently in the movie details section.
+1. Users can rate movies on a scale of 1 to 5 stars based on their viewing experience.
+2. Users have the option to write detailed reviews sharing their thoughts and experiences about the movie.
+3. The app displays the average rating and total number of reviews for each movie prominently in the movie details section.
+
 **10.User Case: Wishlist**
+
 **User Story: As a registered user of CineTicket, I want to create and manage a wishlist of upcoming or desired movies so that I can keep track of them and receive notifications or updates when they become available for booking or screening.**
+
 **Confirmation:**
-Users can easily add movies to their wishlist from the movie details page or search results, using a simple and intuitive interface.
-The wishlist functionality allows users to view their added movies, manage them by removing or marking as watched, and prioritize them based on their preferences.
-Notifications are sent to users when movies in their wishlist become available for pre-booking or screening, ensuring timely updates and engagement with desired content.
+1. Users can easily add movies to their wishlist from the movie details page or search results, using a simple and intuitive interface.
+2. The wishlist functionality allows users to view their added movies, manage them by removing or marking as watched, and prioritize them based on their preferences.
+3. Notifications are sent to users when movies in their wishlist become available for pre-booking or screening, ensuring timely updates and engagement with desired content.
 ## 3.2 Non Functional Requirements
 **Performance Requirements:**
 The system must not accumulate high numbers of users without any fault. Users must be able to signup as a new user to submit order and personalize his dashboard.
