@@ -1,6 +1,6 @@
 Date: 1-July-2025 at 09:10 pm
 
-Location: Online
+Location: Discord
 ## Discussion About Tools
 
 * Trello
