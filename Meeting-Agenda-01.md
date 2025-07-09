@@ -9,6 +9,11 @@ Location: Discord
 
 * Discord
 
+## Discussion About Programming Language
+
+* C
+* C++
+
 ## General Discussion
 
 * Trello => Created a Trello board and does a brief discussion about Trello and adding members.
