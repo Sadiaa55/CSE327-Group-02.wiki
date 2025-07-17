@@ -8,7 +8,7 @@ Date: 19-07-25
 
 # Extended Use Case Diagram
 ## Sadia Islam Mou's(2131724642) Part:
-Use Case: Purchase Movie Ticket Online.
+### Use Case: Purchase Movie Ticket Online.
 Actor: Customer
 
 ***
@@ -39,7 +39,7 @@ Post Condition:
    1. Successful: Ticket purchasing complete.
    2. Unsuccessful: Stay on the same page.
 
-Use Case: Selecting Movie Seats.
+### Use Case: Selecting Movie Seats.
 Actor - Customer
 ***
 Description:
