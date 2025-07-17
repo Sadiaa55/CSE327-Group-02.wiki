@@ -3,9 +3,8 @@ Date: 19-07-25
 # Use Case Diagram:
 <img width="827" height="1111" alt="use case diagram 327" src="https://github.com/user-attachments/assets/dea803cd-6387-428e-be62-73a98e7a7798" />
 
-
 # Class Diagram:
-
+<img width="645" height="561" alt="Class Diagram 327" src="https://github.com/user-attachments/assets/560a5bd4-3336-431b-8242-0fa8135946eb" />
 
 # Extended Use Case Diagram
 ## Sadia Islam Mou's(2131724642) Part:
