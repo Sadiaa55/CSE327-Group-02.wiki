@@ -1,6 +1,7 @@
 Date: 19-07-25
 
 # Use Case Diagram:
+<img width="827" height="1111" alt="use case diagram 327" src="https://github.com/user-attachments/assets/dea803cd-6387-428e-be62-73a98e7a7798" />
 
 
 # Class Diagram:
