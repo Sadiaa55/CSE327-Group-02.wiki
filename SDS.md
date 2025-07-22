@@ -269,6 +269,80 @@ Post Condition:
    2. Unsuccessful: An error message is shown indicating the issue.   
 
 
+
+
+
+## Rubaiya Binte Kibria's (2122094042) Part:
+### Use Case: Managing Wishlist.
+Actor: Customer
+
+***
+
+Description :
+
+   1. Adding Movies to Wishlist
+   2. Viewing and Managing Wishlist
+   3. Receiving Notifications
+
+***
+
+Exception Handling:
+
+   1. Required page not found
+   2. Database Error
+   3. Network connectivity issues
+   4. System failure to send notifications
+
+***
+
+Pre-Condition:
+
+   1. User is logged into the app
+   2. User has added movies to their Wishlist
+   3. User's. device has an active internet connection
+
+***
+
+Post Condition:
+
+   1. Successful: User can manage their Wishlist and receive notifications seamlessly
+   2. Unsuccessful: App displays error messages but allows continued usage of other features
+
+### Use Case: Digital Ticket Access
+Actor: Customer
+
+***
+
+Description:
+
+   1. User selects the option to rate and review a movie
+   2.System displays a rating interface for the user to choose a star rating (1 to 5 stars)
+   3.User submits the star rating and optionally writes a detailed review
+   4.System updates the movie's average rating and adds the review to the list
+
+***
+
+Exception Handling:
+
+   1.Required page not found
+   2.Database Error
+
+***
+
+Pre-Condition:
+
+   1.User is logged in and viewing the movie details.
+   2.User's device has an active internet connection.
+
+***
+
+Post Condition:
+
+   1.Successful: User's rating and review are added to the movie's details
+   2.Unsuccessful: User receives an error message if the submission fails
+
+
+
 ---
 
 # Sequence Diagram:
