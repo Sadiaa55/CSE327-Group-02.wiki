@@ -152,7 +152,7 @@ They proceed to make a payment to complete the ticket purchase.
 
 ---
 
-### ✅ Use Case: Accessing Customer Support
+### Use Case: Accessing Customer Support
 
 **Description:**
 
@@ -173,7 +173,7 @@ They proceed to make a payment to complete the ticket purchase.
 
 ---
 
-### 🎯 Use Case: Setting Movie Genre Preferences  
+### Use Case: Setting Movie Genre Preferences  
 **Actor:** User
 
 **Description:**
