@@ -148,6 +148,82 @@ They proceed to make a payment to complete the ticket purchase.
 
 **Unsuccessful Outcome:**  
 *Stay on the same page or display an appropriate error message.*
+##Tabassum Islam's(2121625642) part:
+###:Use case:Accessing Customer Support
+
+
+***
+
+Description : 
+
+
+        1. User expects 24/7 access to customer support through the app.
+        2. User navigates to customer support section for assistance.
+
+***
+
+   Exception:
+
+        1. App's customer support section is inaccessible.
+        2. User does not receive a timely response from customer support.
+
+***
+
+  Precondition:
+
+       1. Users can read and write in English.
+       2. Users have devices that support internet service.
+       3. Users have an internet connection.
+       4. Users should familiar with browsing and can interact with mobile applications.
+
+
+###Use case: Setting movie genre preferences
+ Actor: user
+
+***
+    Description:
+
+              1. User wants to indicate their interest in movie genres for personalized recommendations.
+              2. User selects preferred genres from the provided list.
+
+***
+
+    Exception:
+
+             1. Technical issues preventing access to genre preferences settings.
+             2. App fails to save user's preferences due to server or connectivity issues.
+
+***
+  
+     Precondition:
+
+                 1. Users can read and write in English.
+                 2. Users have devices that support internet service.
+                 3. Users have an internet connection.
+                 4. Users should have familiar with browsing and can interact with mobile applications.
+
+***
+
+
+    Post Condition:
+
+    Successful:
+
+            1. User selects preferred genres.
+            2. App confirms genre preferences.
+            3. User starts receiving personalized recommendations aligned with selected genres.
+
+***
+
+
+     Unsuccessful:
+              1. User encounters technical issues accessing genre preferences settings.
+              2. App fails to save user's preferences due to
+
+
+
+     
+
 
 ---
 
