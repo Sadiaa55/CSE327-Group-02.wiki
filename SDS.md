@@ -324,22 +324,22 @@ Description:
 
 Exception Handling:
 
-   1.Required page not found
-   2.Database Error
+   1. Required page not found
+   2. Database Error
 
 ***
 
 Pre-Condition:
 
-   1.User is logged in and viewing the movie details.
-   2.User's device has an active internet connection.
+   1. User is logged in and viewing the movie details.
+   2. User's device has an active internet connection.
 
 ***
 
 Post Condition:
 
-   1.Successful: User's rating and review are added to the movie's details
-   2.Unsuccessful: User receives an error message if the submission fails
+   1. Successful: User's rating and review are added to the movie's details
+   2. Unsuccessful: User receives an error message if the submission fails
 
 
 
