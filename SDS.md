@@ -316,9 +316,9 @@ Actor: Customer
 Description:
 
    1. User selects the option to rate and review a movie
-   2.System displays a rating interface for the user to choose a star rating (1 to 5 stars)
-   3.User submits the star rating and optionally writes a detailed review
-   4.System updates the movie's average rating and adds the review to the list
+   2. System displays a rating interface for the user to choose a star rating (1 to 5 stars)
+   3. User submits the star rating and optionally writes a detailed review
+   4. System updates the movie's average rating and adds the review to the list
 
 ***
 
