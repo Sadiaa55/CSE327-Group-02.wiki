@@ -148,8 +148,8 @@ They proceed to make a payment to complete the ticket purchase.
 
 **Unsuccessful Outcome:**  
 *Stay on the same page or display an appropriate error message.*
-##Tabassum Islam's(2121625642) part:
-###:Use case:Accessing Customer Support
+## Tabassum Islam's(2121625642) part:
+### Usecase :Accessing Customer Support
 
 
 ***
