@@ -362,7 +362,7 @@ Post Condition:
 <img width="851" height="1100" alt="aaa drawio" src="https://github.com/user-attachments/assets/ec5c566d-51e7-4acc-a2f2-c5b545754d88" />
 
 ## Diagram By Rubaiya Binte Kibria
-<img width="890" height="830" alt="RubaiyaBinteKibria" src="https://github.com/user-attachments/assets/bacdfd92-277c-428d-acbe-54d274bd9b7a" />
+<img width="1000" height="830" alt="RubaiyaBinteKibria" src="https://github.com/user-attachments/assets/bacdfd92-277c-428d-acbe-54d274bd9b7a" />
 
 
 <img width="887" height="834" alt="RubaiyabinteKibriaa" src="https://github.com/user-attachments/assets/2b439d3a-4054-4526-a69b-32db2a4b3b51" />
