@@ -151,4 +151,14 @@ They proceed to make a payment to complete the ticket purchase.
 
 ---
 
+# Sequence Diagram:
 
+## Diagram By Sadia Islam Mou
+<img width="492" height="681" alt="sadiaislammou" src="https://github.com/user-attachments/assets/ed09e1a2-132e-4504-abff-bc2e022dfd0d" />
+
+## Diagram By Shazneen Rahman
+
+<img width="1928" height="2484" alt="shazneenrahman" src="https://github.com/user-attachments/assets/09224e0a-1804-4b4a-a3f0-25dd244b408b" />
+
+## Diagram By Tabassum Islam
+<img width="682" height="718" alt="tabassumislam" src="https://github.com/user-attachments/assets/9ad2dd2c-9abb-43cb-b854-124cd19790ec" />
