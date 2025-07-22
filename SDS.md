@@ -220,9 +220,62 @@ Description :
               1. User encounters technical issues accessing genre preferences settings.
               2. App fails to save user's preferences due to
 
+## Shifa Haque's (2131172642) Part:
+### Use Case: Online Ticket Refund.
+Actor: Customer
 
+***
 
-     
+Description :
+    Allows the customer to view the refund policy and terms and conditions related to ticket refunds.
+
+***
+Exception :
+
+   1. Required page not found.
+   2. Database error.
+***
+
+Pre Condition:
+
+   1. Users can read and write in English.
+   2. Users have devices that support internet service.
+   3. Users have an internet connection.
+   4. Users are familiar with browsing and can interact with mobile applications.
+***
+
+Post Condition:
+
+   1. Successful: All terms and conditions for ticket refunds are displayed.
+   2. Unsuccessful: An error message is shown indicating the issue.
+
+### Use Case: Notification for Upcoming Movies
+Actor: Customer
+
+***
+
+Description :
+   Our application proactively notifies users about upcoming movies based on their preferences and interests. Users have the flexibility to customize their notification settings, enabling or disabling alerts for various movie-related updates within the app.
+
+***
+Exception :
+
+   1. Required page not found.
+   2. Database error.
+***
+
+Pre Condition:
+
+   1. Users can read and write in English.
+   2. Users have devices that support internet service.
+   3. Users have an internet connection.
+   4. Users are familiar with browsing and can interact with mobile applications.
+***
+
+Post Condition:
+
+   1. Successful: Notification sent.
+   2. Unsuccessful: An error message is shown indicating the issue.   
 
 
 ---
