@@ -177,7 +177,7 @@ Description :
        4. Users should familiar with browsing and can interact with mobile applications.
 
 
-###Use case: Setting movie genre preferences
+### Use case: Setting movie genre preferences
  Actor: user
 
 ***
