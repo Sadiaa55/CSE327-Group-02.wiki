@@ -62,3 +62,93 @@ Post Condition:
 
    1. Successful: Pre Booking complete.
    2. Unsuccessful: Stay on the same page or show an error while completing the process.
+
+## Shazneen Rahman's (2111390642) Part:
+##  Use Case: Digital Ticket Access
+
+**Actor:** Customer
+
+---
+
+###  Description
+
+After successfully purchasing or pre-booking a ticket, the system automatically generates a **digital ticket** in the user’s account.
+
+This digital ticket includes:
+-  Movie Title  
+-  Showtime  
+- Cinema Location  
+-  Seat Numbers
+
+---
+
+###  Exceptions
+
+-  Required page not found (404 Error)
+-  Database connection or query error
+
+---
+
+###  Pre-Conditions
+
+- User can read and write in English  
+- User has a device that supports internet access  
+- User is connected to the internet  
+- User is familiar with browsing and can interact with the mobile application
+
+---
+
+###  Post-Conditions
+
+**Successful Outcome:**
+>  *Congratulations! Your ticket purchase is complete. Here are the details...*
+
+**Unsuccessful Outcome:**
+>  *Stay on the same page or show an error while completing the process*
+
+---
+
+## Use Case: Make Payment
+
+**Actor:** Customer
+
+---
+
+### Description
+
+Customers can view:
+- All show names (Old, New, Upcoming)
+- Available movies and ticket options
+- Date and time of each show
+
+They proceed to make a payment to complete the ticket purchase.
+
+---
+
+### Exceptions
+
+- Required page not found (404 Error)
+- Database error or connectivity failure
+
+---
+
+### Pre-Conditions
+
+- User can read and write in English  
+- User has a device with internet capability  
+- User has an active internet connection  
+- User is familiar with browsing and mobile application interaction
+
+---
+
+### Post-Conditions
+
+**Successful Outcome:**  
+*Ticket purchasing complete.*
+
+**Unsuccessful Outcome:**  
+*Stay on the same page or display an appropriate error message.*
+
+---
+
+
