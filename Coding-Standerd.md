@@ -2,7 +2,6 @@ Date: 01.08.25
 
 ## Class/Methods : Pascel Case
 ```example: class TicketInfo
-
 ```
 
 ## Function : Camel Case
