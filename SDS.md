@@ -306,7 +306,7 @@ Post Condition:
    1. Successful: User can manage their Wishlist and receive notifications seamlessly
    2. Unsuccessful: App displays error messages but allows continued usage of other features
 
-### Use Case: Digital Ticket Access
+### Use Case: Providing Movie Ratings and Reviews
 Actor: Customer
 
 ***
