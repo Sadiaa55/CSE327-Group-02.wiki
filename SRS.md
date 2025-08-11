@@ -86,37 +86,36 @@ Movie lovers can watch their demanding movies on the big screen.
 In the development of Chayachobi, it is essential to identify and address potential risks that could impact the system’s functionality, user satisfaction, and overall reliability. The following risks have been identified as critical to the success of the mobile movie ticketing platform:
 Payment Failure or Fraud Risk: Users may experience failed transactions or unauthorized charges. A situation may arise where a user successfully completes a payment, but due to system downtime, server latency, or third-party payment gateway failures, the digital ticket is not generated or delivered.
 Potential Impact:
-Loss of user trust and dissatisfaction
-Financial disputes or duplicate transactions
-Damage to the brand’s reputation
+1. Loss of user trust and dissatisfaction
+2. Financial disputes or duplicate transactions
+3. Damage to the brand’s reputation
 
 
 Data Privacy and Security Risk: The application processes sensitive user data including personal information and payment credentials. Weak authentication, unencrypted data transmission, or vulnerabilities in system design can expose user data to unauthorized access.
 Potential Impact:
-Breach of user confidentiality
-Legal consequences under data protection laws
-Permanent loss of customer trust
+1. Breach of user confidentiality
+2. Legal consequences under data protection laws
+3. Permanent loss of customer trust
 
 
- System Downtime: The application may become unresponsive during periods of high traffic (e.g., blockbuster releases or weekends) due to poor infrastructure scalability, backend failures, or server overload.
+System Downtime: The application may become unresponsive during periods of high traffic (e.g., blockbuster releases or weekends) due to poor infrastructure scalability, backend failures, or server overload.
 Potential Impact:
-Inability for users to book or manage tickets
-Loss of ticket sales and revenue
-Increased customer complaints and churn
+1. Inability for users to book or manage tickets
+2. Loss of ticket sales and revenue
+3. Increased customer complaints and churn
 
 
 Refund and Cancellation Conflict: Users eligible for refunds may face delays, failed transactions, or denial of refunds due to unclear refund policies or backend processing errors.
 Potential Impact:
-Customer disputes or complaints
-Increased support workload
-Negative reviews or app ratings
+1. Customer disputes or complaints
+2. Increased support workload
+3. Negative reviews or app ratings
 
 
 Incorrect Movie Listings or Seat Plans: The app may display inaccurate showtimes, available seats, or cinema information due to synchronization errors or outdated data feeds. A situation may occure due to synchronization delays, multiple users might select the same seat simultaneously, resulting in overbooking or booking errors.
-Potential Impact:
-Double bookings or invalid tickets
-Customer dissatisfaction and potential financial loss
-Operational inefficiency and support escalations
+Potential Impact: 
+1. Double bookings or invalid tickets 
+2. Customer dissatisfaction and potential financial loss
 
 # Chapter 2
 ## Overall Description
