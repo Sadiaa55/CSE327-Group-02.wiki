@@ -5,8 +5,7 @@
 <img width="1024" height="1536" alt="1000014851" src="https://github.com/user-attachments/assets/b7bcf121-0494-4927-881a-178bd6c74a14" />
 
 ## Setting Movie Genre Preferences
-![2](https://github.com/user-attachments/assets/eca6f09c-f573-4310-9841-940b3da25e5c)
+![genre](https://github.com/user-attachments/assets/e8201a3a-f449-414d-902a-ec019e3ec728)
 
 ## Online Ticket Refund
-![1](https://github.com/user-attachments/assets/f46cb11a-a341-43ec-84df-232ba76cb5cd)
-
+![Refund](https://github.com/user-attachments/assets/42cbc219-6552-4e2f-af9d-8a82d633c240)
