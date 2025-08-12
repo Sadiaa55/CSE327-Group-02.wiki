@@ -1,3 +1,10 @@
+## Sign Up
+<img width="512" height="681" alt="l;ogin" src="https://github.com/user-attachments/assets/1f7a897a-c83e-43e9-bfb2-77b2026850c8" />
+
+## Log In
+<img width="512" height="681" alt="signup" src="https://github.com/user-attachments/assets/124b805f-d580-4c4f-a9ef-214626116f72" />
+
+
 ## Buy Tickets 
 <img width="1024" height="1536" alt="1000014841" src="https://github.com/user-attachments/assets/7269abdd-8054-43fb-92f6-d5be302968ae" />
 
